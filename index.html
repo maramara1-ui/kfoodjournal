@@ -281,7 +281,7 @@
     display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
   }
   .byline { font-size: 12px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
-  .byline strong { color: var(--ink-soft); font-weight: 600; }
+  .byline strong { color: var(--ink-soft); font-weight: 600; white-space: nowrap; }
 
   .lead-side { min-width: 0; padding-left: 26px; display: flex; flex-direction: column; }
   .side-item {
@@ -484,7 +484,8 @@
     margin-top: 15px; font-size: 12.5px; color: var(--ink-muted);
     font-variant-numeric: tabular-nums; letter-spacing: 0.005em;
   }
-  .modal-byline .who { color: var(--ink); font-weight: 700; }
+  .modal-byline .who { color: var(--ink); font-weight: 700; white-space: nowrap; }
+  .modal-byline > span { white-space: nowrap; }
   .modal-byline .vsep { width: 1px; height: 11px; background: var(--rule); }
   .modal-head .close {
     border: 1px solid var(--rule); background: var(--paper); color: var(--ink-muted);
@@ -517,9 +518,12 @@
     gap: 10px 18px; flex-wrap: wrap; margin-top: 32px; padding-top: 14px;
     border-top: 2px solid var(--rule-strong); font-size: 12px; color: var(--ink-muted);
   }
-  .modal-sign .sign-line { display: flex; align-items: baseline; gap: 7px; }
-  .modal-sign .sign-line strong { color: var(--ink-soft); font-weight: 700; font-size: 12.5px; }
-  .modal-sign .sign-line span { color: var(--ink-muted); }
+  .modal-sign .sign-line { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+  .modal-sign .sign-line strong {
+    color: var(--ink-soft); font-weight: 700; font-size: 12.5px;
+    white-space: nowrap; flex: 0 0 auto;
+  }
+  .modal-sign .sign-line span { color: var(--ink-muted); white-space: nowrap; }
   .modal-sign .sign-copy { font-size: 11.5px; color: var(--ink-muted); }
   .cat-tag {
     font-size: 11px; font-weight: 700; color: var(--accent);
@@ -532,7 +536,8 @@
     .modal-dek { font-size: 14.5px; line-height: 1.68; }
     .modal-byline { margin-top: 13px; font-size: 12px; }
     .modal-body { font-size: 15.5px; line-height: 1.85; }
-    .modal-sign { margin-top: 26px; }
+    .modal-sign { margin-top: 26px; flex-direction: column; align-items: flex-start; gap: 6px; }
+    .modal-sign .sign-copy { font-size: 11px; }
   }
 </style>
 </head>
@@ -1120,6 +1125,10 @@ function getArticles() {
   return [...custom, ...DEFAULT_ARTICLES];
 }
 
+function dstr(d) {
+  return String(d || "").replace(/-/g, ".");
+}
+
 function thumb(a) {
   return a.img || FALLBACK_IMG;
 }
@@ -1162,7 +1171,7 @@ function render() {
           <div class="kicker"><i>TOP STORY</i><span>${escapeHtml(h.cat)}</span></div>
           <h2>${escapeHtml(h.title)}</h2>
           <p class="dek">${escapeHtml(h.summary || h.body.slice(0, 140))}</p>
-          <div class="byline"><strong>${escapeHtml(h.author)}</strong> · ${escapeHtml(h.date)}</div>
+          <div class="byline"><strong>${escapeHtml(h.author)}</strong> · ${escapeHtml(dstr(h.date))}</div>
         </article>
         <div class="lead-side">
           ${side.map(a => `
@@ -1201,7 +1210,7 @@ function render() {
           <div class="kicker"><span>${escapeHtml(a.cat)}</span></div>
           <h3>${escapeHtml(a.title)}</h3>
           <p>${escapeHtml(a.summary || a.body.slice(0, 100))}</p>
-          <div class="byline">${escapeHtml(a.author)} · ${escapeHtml(a.date)}</div>
+          <div class="byline">${escapeHtml(a.author)} · ${escapeHtml(dstr(a.date))}</div>
         </article>`).join("");
     }
   }
@@ -1241,7 +1250,7 @@ function openArticle(id) {
   document.getElementById("m-meta").innerHTML =
     '<span class="who">' + escapeHtml(a.author) + '</span>' +
     '<span class="vsep"></span>' +
-    '<span>입력 ' + escapeHtml(a.date) + '</span>' +
+    '<span>입력 ' + escapeHtml(dstr(a.date)) + '</span>' +
     '<span class="vsep"></span>' +
     '<span>' + escapeHtml(a.cat) + '</span>';
   document.getElementById("m-body").innerHTML = bodyHTML(a.body);
