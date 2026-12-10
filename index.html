@@ -686,7 +686,7 @@
     </figure>
     <div class="modal-body" id="m-body"></div>
     <div class="modal-sign" id="m-sign">
-      <div class="sign-line"><strong id="m-sign-who">정종민 기자</strong><span id="m-sign-mail">maramara1@gmail.com</span></div>
+      <div class="sign-line"><strong id="m-sign-who">정종민 기자</strong><span id="m-sign-mail"></span></div>
       <div class="sign-copy" id="m-sign-copy">저작권자 © K푸드저널 무단전재 및 재배포 금지</div>
     </div>
   </div>
@@ -719,6 +719,8 @@
 <script>
 const BYLINE = "정종민 기자";
 const CREDIT = "자료사진";
+// 기사 하단 마감 블록의 기자 이메일 — 변경 시 이 한 줄만 고치면 됩니다.
+const CONTACT_EMAIL = "maramara1@gmail.com";
 
 const EDITOR_ETHICS = `K푸드저널 편집윤리강령
 
@@ -1256,6 +1258,7 @@ function openArticle(id) {
   document.getElementById("m-body").innerHTML = bodyHTML(a.body);
   document.getElementById("m-sign").style.display = "flex";
   document.getElementById("m-sign-who").textContent = a.author;
+  document.getElementById("m-sign-mail").textContent = CONTACT_EMAIL;
   const modal = document.getElementById("read-modal");
   modal.classList.add("open");
   modal.scrollTop = 0;
