@@ -317,6 +317,8 @@
     width: 3px; height: 3px; background: var(--accent);
   }
   .briefs li b { color: var(--ink); font-weight: 700; }
+  .brief-by { display: block; margin-top: 3px; font-size: 10.5px; color: var(--ink-muted); font-weight: 500; }
+  .side-by { font-size: 11px; color: var(--ink-muted); margin-top: 4px; }
   @media (max-width: 1040px) {
     .front { grid-template-columns: 1fr; }
     .front-main { padding-right: 0; }
@@ -471,6 +473,19 @@
     margin: auto 0;
   }
   .modal-head { display: flex; justify-content: space-between; gap: 14px; align-items: flex-start; }
+  .modal-head .head-l { min-width: 0; flex: 1 1 auto; }
+  .modal-dek {
+    margin: 11px 0 0; font-size: 15.5px; line-height: 1.72; color: var(--ink-soft);
+    letter-spacing: -0.012em; font-weight: 500;
+  }
+  .modal-dek:empty { display: none; }
+  .modal-byline {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 9px;
+    margin-top: 15px; font-size: 12.5px; color: var(--ink-muted);
+    font-variant-numeric: tabular-nums; letter-spacing: 0.005em;
+  }
+  .modal-byline .who { color: var(--ink); font-weight: 700; }
+  .modal-byline .vsep { width: 1px; height: 11px; background: var(--rule); }
   .modal-head .close {
     border: 1px solid var(--rule); background: var(--paper); color: var(--ink-muted);
     font-size: 12px; font-weight: 600; padding: 5px 11px; flex: 0 0 auto;
@@ -485,10 +500,27 @@
   .modal .meta { margin-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
   .modal-body {
     font-family: var(--serif); font-size: 16px; line-height: 1.92;
-    white-space: pre-line; margin-top: 18px; word-break: keep-all;
+    margin-top: 24px; word-break: keep-all;
     letter-spacing: -0.01em;
   }
+  .modal-body p { margin: 0 0 17px; }
+  .modal-body p:last-child { margin-bottom: 0; }
+  .modal-body p.lead { font-weight: 600; color: var(--ink); }
+  .modal-body p.sub {
+    font-family: var(--serif); font-size: 16.5px; font-weight: 800; line-height: 1.5;
+    margin: 30px 0 12px; padding-left: 11px; border-left: 3px solid var(--rule-strong);
+    letter-spacing: -0.02em;
+  }
   .modal-body .src { font-family: var(--sans); font-size: 12.5px; color: var(--ink-muted); }
+  .modal-sign {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 10px 18px; flex-wrap: wrap; margin-top: 32px; padding-top: 14px;
+    border-top: 2px solid var(--rule-strong); font-size: 12px; color: var(--ink-muted);
+  }
+  .modal-sign .sign-line { display: flex; align-items: baseline; gap: 7px; }
+  .modal-sign .sign-line strong { color: var(--ink-soft); font-weight: 700; font-size: 12.5px; }
+  .modal-sign .sign-line span { color: var(--ink-muted); }
+  .modal-sign .sign-copy { font-size: 11.5px; color: var(--ink-muted); }
   .cat-tag {
     font-size: 11px; font-weight: 700; color: var(--accent);
     letter-spacing: 0.02em;
@@ -497,7 +529,10 @@
     .modal-bg { padding: 0; }
     .modal { padding: 20px 18px 28px; }
     .modal h2 { font-size: 21px; }
+    .modal-dek { font-size: 14.5px; line-height: 1.68; }
+    .modal-byline { margin-top: 13px; font-size: 12px; }
     .modal-body { font-size: 15.5px; line-height: 1.85; }
+    .modal-sign { margin-top: 26px; }
   }
 </style>
 </head>
@@ -632,9 +667,11 @@
 <div class="modal-bg" id="read-modal" onclick="if(event.target===this) closeModal('read-modal')">
   <div class="modal">
     <div class="modal-head">
-      <div>
+      <div class="head-l">
         <span class="cat-tag" id="m-cat"></span>
         <h2 id="m-title"></h2>
+        <p class="modal-dek" id="m-dek"></p>
+        <div class="modal-byline" id="m-meta"></div>
       </div>
       <button class="close" onclick="closeModal('read-modal')">닫기</button>
     </div>
@@ -642,8 +679,11 @@
       <img id="m-img" src="" alt="">
       <figcaption id="m-caption"></figcaption>
     </figure>
-    <div class="meta byline" id="m-meta"></div>
     <div class="modal-body" id="m-body"></div>
+    <div class="modal-sign" id="m-sign">
+      <div class="sign-line"><strong id="m-sign-who">정종민 기자</strong><span id="m-sign-mail">maramara1@gmail.com</span></div>
+      <div class="sign-copy" id="m-sign-copy">저작권자 © K푸드저널 무단전재 및 재배포 금지</div>
+    </div>
   </div>
 </div>
 
@@ -760,9 +800,7 @@ const DEFAULT_ARTICLES = [
 
 김정욱 농림축산식품부 농산업혁신정책실장은 "물류비 상승 등 쉽지 않은 여건에서도 K-푸드+ 수출이 성장세를 보인 만큼 더욱 견조한 성장을 이어가도록 지원하겠다"며 "신선농산물 최초로 1억 달러를 달성한 포도의 성공 방정식을 다른 품목으로 확산시켜 수출이 농업인의 경영 안정에 실질적인 도움이 되도록 하겠다"고 말했다.
 
-정부는 올해 K-푸드+ 수출 목표를 160억 달러(농식품 122억 달러·농산업 38억 달러)로 설정했다. 다만 11월까지 누적 실적과 연말 수출 흐름을 감안하면 목표 달성은 쉽지 않을 전망이다.
-
-※ 참고: 농림축산식품부 보도참고자료(2026.11.19), 연합뉴스(2026.11.19)`
+정부는 올해 K-푸드+ 수출 목표를 160억 달러(농식품 122억 달러·농산업 38억 달러)로 설정했다. 다만 11월까지 누적 실적과 연말 수출 흐름을 감안하면 목표 달성은 쉽지 않을 전망이다.`
   },
   {
     id: "a9",
@@ -799,9 +837,7 @@ const DEFAULT_ARTICLES = [
 국산 쌀 99%를 내건 제품이 이 흐름에서 버티는 방식은 다시 찾는 맛이다. 칠갑농산 창업주인 이능구 회장은 대표 제품으로 "여름에는 메밀국수, 겨울에는 떡국 떡"을 꼽았다. 그가 1990년 개발해 업계에 무상 공개한 주정침지법도 떡이 전국 유통망에 오르는 데 필요한 보관 기술이었다.
 
 ■ 1조 시장의 조건
-업계는 시장 확대가 간편화와 디저트화 두 축에서 이어질 것으로 본다. 다만 1인분 소포장은 단가를 높이고, 냉동·냉장 유통은 물류비를 키운다. 계절 수요를 사계절 수요로 바꾸는 제품 개발과, 국산 원료를 쓰면서도 가격 경쟁력을 지키는 원가 구조가 1조원 시장 안착의 조건으로 꼽힌다.
-
-※ 참고: 식품의약품안전처 '식품 등의 생산실적'(2025), 한국농촌경제연구원 '2026년 2분기 가구의 가공식품 지출 현황과 특징', 푸드투데이(2026.10.8), 뉴스웨이(2026.11.25), 월요신문(2026.12.10), 한국경제(2026.2.8), 경인일보(2026.2.14), 칠갑농산 보도자료(2026.11.24), 한국경제TV(2026.12.1), 고양신문(2026.5.19)`
+업계는 시장 확대가 간편화와 디저트화 두 축에서 이어질 것으로 본다. 다만 1인분 소포장은 단가를 높이고, 냉동·냉장 유통은 물류비를 키운다. 계절 수요를 사계절 수요로 바꾸는 제품 개발과, 국산 원료를 쓰면서도 가격 경쟁력을 지키는 원가 구조가 1조원 시장 안착의 조건으로 꼽힌다.`
   },
   {
     id: "a10",
@@ -836,9 +872,7 @@ const DEFAULT_ARTICLES = [
 ■ 남은 숙제는 '두 번째 주문'
 수출 확대의 걸림돌은 원가와 물류다. 쌀값과 포장재, 해상 운임이 오르면 중견 제조사의 가격 경쟁력이 흔들린다. 나라마다 다른 인증과 표기 기준도 부담이다. 정부는 2027년 예산에서 수출바우처를 두 배로 늘리고 해외 인증과 현지 마케팅을 단계별로 지원하기로 했다.
 
-쌀가공식품이 라면의 뒤를 잇는 수출 품목이 되려면 기술과 인증, 공급 안정성을 함께 갖춰야 한다는 지적이 나온다. 첫 주문보다 어려운 것은 같은 품질로 제때 다시 공급하는 두 번째 주문이라는 것이다.
-
-※ 참고: 농림축산식품부 K-푸드+ 수출 실적(2026.11.19), 머니투데이(2026.5.21·6.2·8.19), 고양신문(2026.5.19), 미주중앙일보(2026.2.5), 더바이어(2026.1.28), 파이낸셜뉴스(2026.3.24), 중소벤처기업부 보도자료(2026.12.3)`
+쌀가공식품이 라면의 뒤를 잇는 수출 품목이 되려면 기술과 인증, 공급 안정성을 함께 갖춰야 한다는 지적이 나온다. 첫 주문보다 어려운 것은 같은 품질로 제때 다시 공급하는 두 번째 주문이라는 것이다.`
   },
   {
     id: "a5",
@@ -872,9 +906,7 @@ const DEFAULT_ARTICLES = [
 ■ 식품·수출기업엔 어떤 영향
 원화 가치가 되돌려질 경우 달러로 받는 수출 대금의 원화 환산액은 줄어든다. 반대로 수입 원료와 포장재 결제 부담은 환율 하락으로 다소 완화되는 측면이 있다. 식품업계는 유청단백·커피 추출액·탈지분유 등 수입 원료 비중이 높아 환율과 국제 원자재 가격에 민감하다. 미국 기준금리 인상은 달러 표시 차입 비용을 높이는 요인으로, 달러 조달 비중이 있는 중소 수출기업에는 부담이다.
 
-시장의 시선은 12월 10일 밤(한국시간 오후 10시 30분) 발표되는 미국 11월 소비자물가지수(CPI)로 옮겨가고 있다. 워시 의장이 선행 물가 지표 개선을 강조한 직후 나오는 지표인 만큼 내년 금리 경로를 가늠할 분수령이 될 전망이다.
-
-※ 참고: 연방준비제도 FOMC 성명(2026.12.9), 연합뉴스·뉴스핌·CNBC(2026.12.9~10), KB국민은행 외환분석(2026.12.10)`
+시장의 시선은 12월 10일 밤(한국시간 오후 10시 30분) 발표되는 미국 11월 소비자물가지수(CPI)로 옮겨가고 있다. 워시 의장이 선행 물가 지표 개선을 강조한 직후 나오는 지표인 만큼 내년 금리 경로를 가늠할 분수령이 될 전망이다.`
   },
   {
     id: "a7",
@@ -904,9 +936,7 @@ const DEFAULT_ARTICLES = [
 ■ 남은 과제는 투자와 사람
 중소 식품기업 입장에서는 초기 설비투자 부담과 전문인력 부족이 여전히 걸림돌이다. 원료 상태가 매일 달라지는 식품 공정 특성상 데이터 표준화와 현장 검증 없이는 AI 도입 효과를 기대하기 어렵다는 지적도 나온다. 정부는 국내 푸드테크 기업의 수출 여건을 고려해 국제표준화도 본격 추진하겠다는 계획이다.
 
-김정욱 농림축산식품부 농산업혁신정책실장은 "AI와 로봇을 활용한 스마트팩토리는 고효율·고정밀 맞춤형 생산 등 식품산업의 AX(AI 전환)에 새로운 가능성을 열고 있다"며 "식품 분야 AI·자동화 R&D 지원을 확대하고 푸드테크 기술과 수출 현안을 고려한 국제표준화를 추진하겠다"고 밝혔다.
-
-※ 참고: 2026 코리아 테크 페스티벌(ktfshow.com)·산업통상부 보도자료(2026.12.9), 뉴시스(2026.11.6·12.5), 경북일보(2026.11.19), 농림축산식품부(2026.6.10)`
+김정욱 농림축산식품부 농산업혁신정책실장은 "AI와 로봇을 활용한 스마트팩토리는 고효율·고정밀 맞춤형 생산 등 식품산업의 AX(AI 전환)에 새로운 가능성을 열고 있다"며 "식품 분야 AI·자동화 R&D 지원을 확대하고 푸드테크 기술과 수출 현안을 고려한 국제표준화를 추진하겠다"고 밝혔다.`
   },
   {
     id: "a1",
@@ -935,9 +965,7 @@ const DEFAULT_ARTICLES = [
 ■ '행사 이후'가 진짜 승부
 정양오 이마트 전략마케팅 본부장은 "모임이 많아지는 연말을 맞아 온 가족이 함께 즐길 수 있는 먹거리부터 생활용품까지 다양한 할인 행사를 마련했다"며 "장바구니 부담을 덜고 풍성한 연말을 보내시길 바란다"고 말했다. 김채성 롯데마트 판촉마케팅팀장은 "연말 수요가 집중되는 홈파티 먹거리와 겨울 제철 신선식품, 선물용 완구를 중심으로 기획했다"고 설명했다.
 
-문제는 할인 행사가 매출 '볼륨'을 키우는 동안 마진은 얇아진다는 점이다. 10분기 연속 역성장을 끊으려면 행사 기간 이후에도 재방문이 이어져야 한다. 관건은 신선식품 품질과 상품 구성, 매장 체험 같은 오프라인만의 강점을 얼마나 차별화하느냐다. 이번 연말 할인전이 내수 한파 속 대형마트의 '바닥 확인' 무대가 될지 주목된다.
-
-※ 참고: 국가데이터처 산업활동동향·KOSIS(3분기), 이마트·롯데마트·홈플러스 보도자료(2026.12.2~12.5), GS리테일`
+문제는 할인 행사가 매출 '볼륨'을 키우는 동안 마진은 얇아진다는 점이다. 10분기 연속 역성장을 끊으려면 행사 기간 이후에도 재방문이 이어져야 한다. 관건은 신선식품 품질과 상품 구성, 매장 체험 같은 오프라인만의 강점을 얼마나 차별화하느냐다. 이번 연말 할인전이 내수 한파 속 대형마트의 '바닥 확인' 무대가 될지 주목된다.`
   },
   {
     id: "a2",
@@ -973,9 +1001,7 @@ const DEFAULT_ARTICLES = [
 
 정부는 12월 2일 물가관계차관회의와 민생침해 범정부 합동대응반 회의를 열고 대응책을 점검했다. 권대영 재정경제부 1차관은 "인상이 불가피한 경우에도 인상 폭을 최소화하고 인상 시점을 분산해 가계 부담이 집중되지 않도록 해야 한다"고 강조했다. 정부는 할당관세와 원료 구매자금 지원으로 원가 부담을 덜어주고, 공정거래위원회는 주요 외식업체와 가격·중량 변경 사전 고지 협약을 맺었다.
 
-그럼에도 업계는 원가 압력이 여전하다고 본다. 유청단백 가격이 1년 새 150% 뛰는 등 원료 가격 변동성이 커진 데다 중동전쟁 여파로 포장재·물류비 부담이 누적됐다는 설명이다. 김대종 세종대 경영학부 교수는 "생산·유통 비용이 전반적으로 높아져 기업들이 누적된 원가 부담을 소비자 가격에 반영하는 흐름이 이어지고 있다"며 "내년에도 가공식품과 외식 물가의 상승 압력은 지속될 가능성이 높다"고 말했다.
-
-※ 참고: 국가데이터처 '2026년 11월 소비자물가동향'(2026.12.2), 한국은행 생산자물가지수(10월), 경인방송·헤럴드경제·데일리한국·아주경제(2026.12.1~9)`
+그럼에도 업계는 원가 압력이 여전하다고 본다. 유청단백 가격이 1년 새 150% 뛰는 등 원료 가격 변동성이 커진 데다 중동전쟁 여파로 포장재·물류비 부담이 누적됐다는 설명이다. 김대종 세종대 경영학부 교수는 "생산·유통 비용이 전반적으로 높아져 기업들이 누적된 원가 부담을 소비자 가격에 반영하는 흐름이 이어지고 있다"며 "내년에도 가공식품과 외식 물가의 상승 압력은 지속될 가능성이 높다"고 말했다.`
   },
   {
     id: "a4",
@@ -1005,9 +1031,7 @@ const DEFAULT_ARTICLES = [
 
 정부는 검역 협상과 현지 유통망 확보로 품목과 시장을 넓히고 있다. 국산 단감은 17년에 걸친 협상 끝에 이달 중국에 처음 수출됐고, 농림축산식품부와 한국농수산식품유통공사(aT)가 지난 11월 21~24일 중국 선전에서 연 단감 시식 행사에는 1만5,000여 명이 참여했다. 포도 수출 확대 경험을 다른 품목에 적용하겠다는 구상도 내놨다.
 
-라면 의존을 낮추려면 품목 다변화와 함께 '두 번째 주문'을 받아낼 공급 안정성이 필요하다는 지적이 나온다. K-푸드 수출의 다음 단계는 라면 이후의 주력 품목을 언제, 무엇으로 만들 수 있느냐에 달려 있다.
-
-※ 참고: 농림축산식품부 K-푸드+ 수출 실적(2026.11.19), 이투데이(2026.12.8), 뉴시스(2026.11.30)`
+라면 의존을 낮추려면 품목 다변화와 함께 '두 번째 주문'을 받아낼 공급 안정성이 필요하다는 지적이 나온다. K-푸드 수출의 다음 단계는 라면 이후의 주력 품목을 언제, 무엇으로 만들 수 있느냐에 달려 있다.`
   },
   {
     id: "a6",
@@ -1036,9 +1060,7 @@ const DEFAULT_ARTICLES = [
 중기부는 정부안 제출 뒤 이소영 장관이 취임(9월)하고 지역 현장에서 업계·전문가 의견을 들은 결과가 반영됐다고 설명했다. 중소기업들은 3대 메가프로젝트에서 소외될 수 있다는 우려를, 벤처업계는 자본시장 제도 개편으로 상장이 어려워질 수 있다는 점을, 소상공인은 이자·임대료·인건비·플랫폼 수수료 부담을 각각 제기했다.
 
 ■ 식품기업이 챙길 것
-중소 식품 제조기업 입장에서는 수출바우처 확대가 가장 직접적인 변화다. 해외 인증, 디자인, 마케팅을 묶어 지원받을 수 있고 성장 단계별로 지원 범위가 달라진다. 여기에 농림축산식품부·한국농수산식품유통공사(aT)의 부처협업형 스마트공장 지원(기업당 최대 2억 원·1대1 매칭)과 중기부의 수출지향형 스마트공장 사업을 함께 활용하면 자동화 설비와 해외 판로를 동시에 준비할 수 있다. 2028년 ESG 공시 의무화를 앞두고 공급망에 속한 중소기업은 탄소·국제 인증 지원 사업을 미리 확인해 둘 필요가 있다.
-
-※ 참고: 중소벤처기업부 보도자료(2026.12.3), 연합뉴스·뉴스핌·ZDNet Korea(2026.12.3)`
+중소 식품 제조기업 입장에서는 수출바우처 확대가 가장 직접적인 변화다. 해외 인증, 디자인, 마케팅을 묶어 지원받을 수 있고 성장 단계별로 지원 범위가 달라진다. 여기에 농림축산식품부·한국농수산식품유통공사(aT)의 부처협업형 스마트공장 지원(기업당 최대 2억 원·1대1 매칭)과 중기부의 수출지향형 스마트공장 사업을 함께 활용하면 자동화 설비와 해외 판로를 동시에 준비할 수 있다. 2028년 ESG 공시 의무화를 앞두고 공급망에 속한 중소기업은 탄소·국제 인증 지원 사업을 미리 확인해 둘 필요가 있다.`
   },
   {
     id: "a8",
@@ -1071,13 +1093,17 @@ const DEFAULT_ARTICLES = [
 ■ 식품업계에 주는 의미
 가공식품·외식 가격이 오르는 상황에서 가계가 소비를 줄이면 식품기업은 '가격 인상'과 '판매량 감소'를 동시에 맞게 된다. 실제로 대형마트 매출은 10분기 연속 줄고 있다. 연말 할인전과 소용량·가성비 상품이 늘어나는 이유다.
 
-현대경제연구원은 보고서에서 "수출 호황의 낙수효과를 기다리지 말고 내수가 자체 복원력으로 경제 안전판 기능을 확보할 수 있도록 해야 한다"고 밝혔다. 기업 투자 활성화를 위한 규제 완화와 민간 일자리 창출, 청년·중장년 고용 지원, 사회간접자본(SOC) 투자 확대, 가계·중소기업의 금리 부담을 고려한 균형 잡힌 통화정책을 제안했다. 위험 요인으로는 미국 연준의 매파적 통화정책과 글로벌 AI 투자 조정 가능성, 국내 가계 소비 위축을 꼽았다.
-
-※ 참고: 국가데이터처 산업활동동향(10월)·소비자물가동향(11월), 한국은행 소비자동향조사(11월), 현대경제연구원 '최근 경제 동향과 경기 판단'(2026.12.3)`
+현대경제연구원은 보고서에서 "수출 호황의 낙수효과를 기다리지 말고 내수가 자체 복원력으로 경제 안전판 기능을 확보할 수 있도록 해야 한다"고 밝혔다. 기업 투자 활성화를 위한 규제 완화와 민간 일자리 창출, 청년·중장년 고용 지원, 사회간접자본(SOC) 투자 확대, 가계·중소기업의 금리 부담을 고려한 균형 잡힌 통화정책을 제안했다. 위험 요인으로는 미국 연준의 매파적 통화정책과 글로벌 AI 투자 조정 가능성, 국내 가계 소비 위축을 꼽았다.`
   }
 ];
 
 const EDITOR_PICKS = ["a3", "a5", "a7", "a1", "a2"];
+const BRIEFS = [
+  { id: "a5", k: "미 11월 CPI", t: "한국시간 10일 밤 10시 30분 발표" },
+  { id: "a7", k: "코리아 테크 페스티벌", t: "11일 오후 5시 폐막, 관람 무료" },
+  { id: "a3", k: "내년 K-푸드+ 목표", t: "160억 달러…올해 122.9억 달러" },
+  { id: "a9", k: "칠갑농산", t: "코스트코 '우리쌀 떡국떡' 입점" }
+];
 const FALLBACK_IMG = "images/export-port.jpg";
 
 let currentCat = "전체";
@@ -1144,20 +1170,23 @@ function render() {
               <div class="side-text">
                 <div class="side-cat">${escapeHtml(a.cat)}</div>
                 <h3>${escapeHtml(a.title)}</h3>
+                <div class="side-by">${escapeHtml(a.author)}</div>
               </div>
               <img class="side-thumb" src="${thumb(a)}" alt="" width="84" height="60" loading="lazy">
             </article>`).join("")}
           <div class="briefs">
             <div class="briefs-head">단신</div>
-            <ul>
-              <li onclick="openArticle('a5')"><b>미 11월 CPI</b> 한국시간 10일 밤 10시 30분 발표</li>
-              <li onclick="openArticle('a7')"><b>코리아 테크 페스티벌</b> 11일 오후 5시 폐막, 관람 무료</li>
-              <li onclick="openArticle('a3')"><b>내년 K-푸드+ 목표</b> 160억 달러…올해 122.9억 달러</li>
-              <li onclick="openArticle('a9')"><b>칠갑농산</b> 코스트코 '우리쌀 떡국떡' 입점</li>
-            </ul>
+            <ul id="brief-list"></ul>
           </div>
         </div>
       </div>`;
+
+    const bl = document.getElementById("brief-list");
+    if (bl) bl.innerHTML = BRIEFS.map(b => {
+      const src = all.find(x => x.id === b.id);
+      const by = src ? src.author : BYLINE;
+      return `<li onclick="openArticle('${b.id}')"><b>${escapeHtml(b.k)}</b> ${escapeHtml(b.t)}<span class="brief-by">${escapeHtml(by)}</span></li>`;
+    }).join("");
 
     if (rest.length === 0) {
       band.style.display = "none";
@@ -1188,18 +1217,36 @@ function render() {
   }).join("");
 }
 
+function bodyHTML(body) {
+  const lines = String(body || "").replace(/\n{2,}/g, "\n").split("\n")
+    .map(t => t.trim()).filter(Boolean);
+  return lines.map((t, i) => {
+    if (/^※/.test(t)) return "";
+    if (/^■/.test(t)) return '<p class="sub">' + escapeHtml(t.replace(/^■\s*/, "")) + "</p>";
+    if (i === 0) return '<p class="lead">' + escapeHtml(t) + "</p>";
+    return "<p>" + escapeHtml(t) + "</p>";
+  }).join("");
+}
+
 function openArticle(id) {
   const a = getArticles().find(x => x.id === id);
   if (!a) return;
   document.getElementById("m-cat").textContent = a.cat;
   document.getElementById("m-title").textContent = a.title;
-  const fig = document.getElementById("m-fig");
+  document.getElementById("m-dek").textContent = a.summary || "";
+  document.getElementById("m-fig").style.display = "block";
   document.getElementById("m-img").src = thumb(a);
   document.getElementById("m-img").alt = a.title;
   document.getElementById("m-caption").innerHTML = credit(a);
-  fig.style.display = "block";
-  document.getElementById("m-meta").textContent = `${a.author} · 입력 ${a.date}`;
-  document.getElementById("m-body").textContent = a.body;
+  document.getElementById("m-meta").innerHTML =
+    '<span class="who">' + escapeHtml(a.author) + '</span>' +
+    '<span class="vsep"></span>' +
+    '<span>입력 ' + escapeHtml(a.date) + '</span>' +
+    '<span class="vsep"></span>' +
+    '<span>' + escapeHtml(a.cat) + '</span>';
+  document.getElementById("m-body").innerHTML = bodyHTML(a.body);
+  document.getElementById("m-sign").style.display = "flex";
+  document.getElementById("m-sign-who").textContent = a.author;
   const modal = document.getElementById("read-modal");
   modal.classList.add("open");
   modal.scrollTop = 0;
@@ -1210,9 +1257,12 @@ function showInfo(title, text) {
   const body = text.startsWith(title) ? text.slice(title.length).replace(/^\s+/, "") : text;
   document.getElementById("m-cat").textContent = "편집국 안내";
   document.getElementById("m-title").textContent = title;
+  document.getElementById("m-dek").textContent = "";
   document.getElementById("m-fig").style.display = "none";
-  document.getElementById("m-meta").textContent = "K푸드저널 (주식회사 위두)";
-  document.getElementById("m-body").textContent = body;
+  document.getElementById("m-meta").innerHTML =
+    '<span class="who">K푸드저널</span><span class="vsep"></span><span>주식회사 위두</span>';
+  document.getElementById("m-body").innerHTML = bodyHTML(body);
+  document.getElementById("m-sign").style.display = "none";
   const modal = document.getElementById("read-modal");
   modal.classList.add("open");
   document.body.style.overflow = "hidden";
