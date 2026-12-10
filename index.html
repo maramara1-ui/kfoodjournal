@@ -284,7 +284,7 @@
   .byline { font-size: 12px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
   .byline strong { color: var(--ink-soft); font-weight: 600; }
 
-  .lead-side { min-width: 0; padding-left: 26px; }
+  .lead-side { min-width: 0; padding-left: 26px; display: flex; flex-direction: column; }
   .side-item {
     display: flex; gap: 12px; align-items: flex-start;
     padding: 13px 0; border-bottom: 1px dotted var(--rule); cursor: pointer;
@@ -301,6 +301,23 @@
     width: 84px; height: 60px; object-fit: cover; flex: 0 0 auto;
     background: var(--paper-alt); display: block;
   }
+  .briefs { margin-top: auto; padding-top: 14px; border-top: 2px solid var(--rule-strong); }
+  .briefs-head {
+    font-family: var(--serif); font-size: 13px; font-weight: 800; letter-spacing: 0.04em;
+    color: var(--ink); margin-bottom: 7px;
+  }
+  .briefs ul { list-style: none; margin: 0; padding: 0; }
+  .briefs li {
+    font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); cursor: pointer;
+    padding: 7px 0 7px 10px; border-bottom: 1px dotted var(--rule);
+    position: relative; letter-spacing: -0.01em;
+  }
+  .briefs li:last-child { border-bottom: none; }
+  .briefs li::before {
+    content: ""; position: absolute; left: 0; top: 15px;
+    width: 3px; height: 3px; background: var(--accent);
+  }
+  .briefs li b { color: var(--ink); font-weight: 700; }
   @media (max-width: 1040px) {
     .front { grid-template-columns: 1fr; }
     .front-main { padding-right: 0; }
@@ -370,14 +387,13 @@
   }
   .story-grid {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 0; row-gap: 0;
+    column-gap: 0; row-gap: 0; margin: 0 -22px;
   }
   .story {
-    padding: 20px 22px 24px 0; cursor: pointer; min-width: 0;
+    padding: 20px 22px 24px; cursor: pointer; min-width: 0;
     border-bottom: 1px solid var(--rule);
   }
-  .story:nth-child(3n+2), .story:nth-child(3n+3) { padding-left: 22px; border-left: 1px solid var(--rule); }
-  .story:nth-child(3n+2) { padding-right: 22px; }
+  .story:nth-child(3n+2), .story:nth-child(3n+3) { border-left: 1px solid var(--rule); }
   .story:first-child { padding-top: 18px; }
   .story figure { margin: 0 0 12px; }
   .story figure img {
@@ -398,11 +414,11 @@
   .story .kicker { font-size: 10.5px; margin-bottom: 6px; }
   @media (max-width: 1040px) {
     .story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .story:nth-child(n) { padding-left: 0; border-left: none; padding-right: 22px; }
-    .story:nth-child(2n) { padding-left: 22px; border-left: 1px solid var(--rule); }
+    .story:nth-child(n) { border-left: none; }
+    .story:nth-child(2n) { border-left: 1px solid var(--rule); }
   }
   @media (max-width: 640px) {
-    .story-grid { grid-template-columns: 1fr; }
+    .story-grid { grid-template-columns: 1fr; margin: 0; }
     .story:nth-child(n) { padding: 18px 0 20px; border-left: none; }
     .story h3 { font-size: 17px; }
   }
@@ -1130,6 +1146,15 @@ function render() {
               </div>
               <img class="side-thumb" src="${thumb(a)}" alt="" width="84" height="60" loading="lazy">
             </article>`).join("")}
+          <div class="briefs">
+            <div class="briefs-head">단신</div>
+            <ul>
+              <li onclick="openArticle('a5')"><b>미 11월 CPI</b> 한국시간 10일 밤 10시 30분 발표</li>
+              <li onclick="openArticle('a7')"><b>코리아 테크 페스티벌</b> 11일 오후 5시 폐막, 관람 무료</li>
+              <li onclick="openArticle('a3')"><b>내년 K-푸드+ 목표</b> 160억 달러…올해 122.9억 달러</li>
+              <li onclick="openArticle('a9')"><b>칠갑농산</b> 코스트코 '우리쌀 떡국떡' 입점</li>
+            </ul>
+          </div>
         </div>
       </div>`;
 
