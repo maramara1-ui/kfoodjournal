@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>K푸드저널</title>
-<meta name="description" content="K푸드저널 창간호. 국내외 식품·유통, K-푸드 수출, 경제·정책, 시사·산업 현장을 취재·보도합니다.">
+<meta name="description" content="K푸드저널. 국내외 식품·유통, K-푸드 수출, 경제·정책, 시사·산업 현장을 취재·보도합니다.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://kfoodjournal.co.kr/">
@@ -540,6 +540,83 @@
     .modal-sign .sign-copy { font-size: 11px; }
   }
 </style>
+<script>
+/* ── 발행 호수 자동 표기 (창간일 2026-12-10 = 제1호, Asia/Seoul 기준 매일 +1) ──
+   data-issue            → 제N호
+   data-issue="vol"      → VOL.N
+   data-issue="pair"     → 제N호 · VOL.N
+   data-issue-date="YYYY-MM-DD" → 그 발행일 기준 호수 (없으면 오늘)
+   data-today            → 오늘 날짜 (2026년 12월 12일 토요일)
+   data-today="short"    → 오늘 날짜 (2026년 12월 12일)
+   ─────────────────────────────────────────────────────────────────── */
+(function () {
+  var FIRST = Date.UTC(2026, 11, 10), DAY = 86400000;
+  function kstDay(d) {
+    var k = new Date(d.getTime() + 9 * 3600000);
+    return Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate());
+  }
+  function parseDay(s) {
+    var m;
+    if (!s) return null;
+    if ((m = /(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s))) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    if ((m = /(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일/.exec(s))) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return null;
+  }
+  function issueNo(dateStr) {
+    var base = parseDay(dateStr);
+    if (base === null) base = kstDay(new Date());
+    var n = Math.round((base - FIRST) / DAY) + 1;
+    return n < 1 ? 1 : n;
+  }
+  function issueText(mode, dateStr) {
+    var n = issueNo(dateStr);
+    if (mode === "vol") return "VOL." + n;
+    if (mode === "pair") return "제" + n + "호 · VOL." + n;
+    return "제" + n + "호";
+  }
+  function todayText(mode) {
+    var k = new Date(Date.now() + 9 * 3600000);
+    var w = ["일", "월", "화", "수", "목", "금", "토"][k.getUTCDay()];
+    var s = k.getUTCFullYear() + "년 " + (k.getUTCMonth() + 1) + "월 " + k.getUTCDate() + "일";
+    return mode === "short" ? s : s + " " + w + "요일";
+  }
+  function fill(root) {
+    var r = root || document, list, i, el, t, p, w, hit, box, m, ctx;
+    list = r.querySelectorAll("[data-issue]");
+    for (i = 0; i < list.length; i++) {
+      el = list[i];
+      el.textContent = issueText(el.getAttribute("data-issue") || "", el.getAttribute("data-issue-date"));
+    }
+    list = r.querySelectorAll("[data-today]");
+    for (i = 0; i < list.length; i++) {
+      el = list[i];
+      el.textContent = todayText(el.getAttribute("data-today"));
+    }
+    /* 예전 표기('창간호')가 남아 있으면 기사 발행일(또는 오늘) 기준 호수로 바꾼다 */
+    if (!document.body) return;
+    w = document.createTreeWalker(r === document ? document.body : r, NodeFilter.SHOW_TEXT, null);
+    hit = [];
+    while ((t = w.nextNode())) {
+      p = t.parentNode;
+      if (!p || /^(SCRIPT|STYLE|TITLE)$/.test(p.nodeName)) continue;
+      if (/^\s*창간호(\s*[·⋅]\s*VOL\.?\s*\d+)?\s*$/.test(t.nodeValue)) hit.push(t);
+    }
+    for (i = 0; i < hit.length; i++) {
+      t = hit[i];
+      ctx = null;
+      box = t.parentNode.closest ? t.parentNode.closest(".lead-by, .meta, .byline, .mv-meta, .m-meta, .modal-byline") : null;
+      if (box && (m = /(\d{4}-\d{2}-\d{2})/.exec(box.textContent))) ctx = m[1];
+      t.nodeValue = issueText("", ctx);
+    }
+  }
+  window.issueNo = issueNo;
+  window.issueText = issueText;
+  window.issueLabel = function (dateStr) { return issueText("", dateStr); };
+  window.renderIssueMarks = fill;
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { fill(); });
+  else fill();
+})();
+</script>
 </head>
 <body>
 
@@ -550,7 +627,7 @@
     <span>발행 주식회사 위두</span>
     <span class="u-sep utility-extra">|</span>
     <span class="utility-extra">인터넷신문 등록 준비중</span>
-    <span class="utility-right"><span class="dim">창간호</span></span>
+    <span class="utility-right"><span class="dim" data-issue>제2호</span></span>
   </div>
 </div>
 
