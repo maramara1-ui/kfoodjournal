@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a18.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a18.jpg</image:loc>
+      <image:title>‘중통령’ 선거 6파전…식품·제조 조합 겨냥한 납품단가·공공조달 공약</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a17.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
