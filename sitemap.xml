@@ -1,9 +1,180 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kfoodjournal.co.kr/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a17.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a17.jpg</image:loc>
+      <image:title>비비고 김, 미국 틱톡숍 3주 만에 완판…조회 5,000만 회가 연 매대 확장</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a16.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a16.jpg</image:loc>
+      <image:title>밀가루·버터 값 내렸는데 빵값 6.1%…할인 끝나자 드러난 인상분</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a15.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a15.jpg</image:loc>
+      <image:title>송미령 장관 14일 뉴욕·리마행…K푸드 수출, 미주·중남미로 넓힌다</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a14.jpg</image:loc>
+      <image:title>‘무알코올’ 4개 제품서 알코올 검출…‘알코올 제로’ 광고 114건 적발</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a13.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a13.jpg</image:loc>
+      <image:title>농림업 생산액 64조8,555억…쌀·채소 줄고 축산·과일이 버텼다</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a12.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a12.jpg</image:loc>
+      <image:title>김·김치 국제규격 선점…정부, K푸드 &apos;규제 장벽&apos; 대응 전략</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a11.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a11.jpg</image:loc>
+      <image:title>우리쌀 떡국떡 기업의 성실경영…칠갑농산, 인천국세청장 표창</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a3.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/export-port.jpg</image:loc>
+      <image:title>K-푸드+ 수출 122.9억 달러 역대 최고…라면·포도가 끌었다</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a9.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/mart-tteok.jpg</image:loc>
+      <image:title>1조원 눈앞 &apos;떡&apos; 시장…겨울 성수기 떡국떡, 소포장·창고형 채널로</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/factory-packaging.jpg</image:loc>
+      <image:title>쌀가공식품 수출 8.9%↑…&apos;포스트 라면&apos;으로 부상한 떡·면류</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a5.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/fx-trading-room.jpg</image:loc>
+      <image:title>미 연준 0.25%p 전격 인상…한미 금리차 1%p, 환율은 1,320원대</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a7.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/smart-factory-ai.jpg</image:loc>
+      <image:title>&apos;피지컬 AI&apos;가 식품공장 문 두드린다…코리아 테크 페스티벌 개막</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a1.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/holiday-cart.jpg</image:loc>
+      <image:title>대형마트 10분기 연속 &apos;역성장&apos;…연말 반값 할인전이 뚫을까</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/grocery-prices.jpg</image:loc>
+      <image:title>물가 2.7%로 둔화인데 가공식품 3.2%…연말연초 &apos;줄인상&apos; 언제까지</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a4.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/ramen-line.jpg</image:loc>
+      <image:title>라면 빼면 1.8%…K-푸드 수출의 다음 주자 찾기</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a6.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/assembly-budget.jpg</image:loc>
+      <image:title>2027년 예산 확정…수출바우처 2배, 피지컬 AI 실증 1,728억 신설</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a8.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/quiet-checkout.jpg</image:loc>
+      <image:title>소매판매 4.2% 감소 &apos;6년여 만에 최대&apos;…물가보다 무거운 장바구니</image:title>
+    </image:image>
   </url>
 </urlset>

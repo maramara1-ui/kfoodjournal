@@ -539,6 +539,13 @@
     .modal-sign { margin-top: 26px; flex-direction: column; align-items: flex-start; gap: 6px; }
     .modal-sign .sign-copy { font-size: 11px; }
   }
+
+  /* 카드 => 기사 페이지 링크 (모달 동작 유지) */
+  a.lead, a.story, a.side-item, a.rank-item { text-decoration: none; color: inherit; }
+  a.lead, a.story { display: block; }
+  a.rank-item { display: flex; }
+  .briefs li a { display: block; text-decoration: none; color: inherit; }
+  .briefs li a:hover b { color: var(--accent); }
 </style>
 <script>
 /* ── 발행 호수 자동 표기 (창간일 2026-12-10 = 제1호, Asia/Seoul 기준 매일 +1) ──
@@ -617,6 +624,20 @@
   else fill();
 })();
 </script>
+<style>/* ── 전체 기사 목록 (1면 하단) ─────────────────────── */
+  .allnews { padding: 26px 0 34px; margin-top: 26px; border-top: 1px solid var(--rule); }
+  .allnews h2 { font-family: var(--serif); font-size: 20px; margin: 0 0 4px; letter-spacing: -.02em; }
+  .allnews .an-sub { font-size: 12.5px; color: var(--ink-muted); margin: 0 0 12px; }
+  .allnews h3 { font-size: 11.5px; letter-spacing: .12em; color: var(--accent);
+                font-weight: 800; margin: 18px 0 4px; }
+  .allnews ul { list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 760px) { .allnews ul { columns: 2; column-gap: 32px; } }
+  .allnews li { border-bottom: 1px solid var(--rule); padding: 8px 0; font-size: 14px;
+                line-height: 1.5; break-inside: avoid; }
+  .allnews li a { display: block; }
+  .allnews li a:hover { color: var(--accent); }
+  .allnews li .d { color: var(--ink-muted); font-size: 11.5px; margin-left: 6px; white-space: nowrap; }
+</style>
 </head>
 <body>
 
@@ -711,6 +732,45 @@
     </section>
   </div>
 </main>
+
+<section class="allnews" id="all-articles">
+  <div class="wrap">
+    <h2>전체 기사 목록</h2>
+    <p class="an-sub">17건 · 기사 제목을 누르면 기사 원문 페이지로 이동합니다.</p>
+    <h3>식품·유통</h3>
+    <ul>
+      <li><a href="articles/a17.html">비비고 김, 미국 틱톡숍 3주 만에 완판…조회 5,000만 회가 연 매대 확장<span class="d">12.15</span></a></li>
+      <li><a href="articles/a16.html">밀가루·버터 값 내렸는데 빵값 6.1%…할인 끝나자 드러난 인상분<span class="d">12.15</span></a></li>
+      <li><a href="articles/a13.html">농림업 생산액 64조8,555억…쌀·채소 줄고 축산·과일이 버텼다<span class="d">12.12</span></a></li>
+      <li><a href="articles/a11.html">우리쌀 떡국떡 기업의 성실경영…칠갑농산, 인천국세청장 표창<span class="d">12.10</span></a></li>
+      <li><a href="articles/a9.html">1조원 눈앞 &#x27;떡&#x27; 시장…겨울 성수기 떡국떡, 소포장·창고형 채널로<span class="d">12.10</span></a></li>
+      <li><a href="articles/a1.html">대형마트 10분기 연속 &#x27;역성장&#x27;…연말 반값 할인전이 뚫을까<span class="d">12.10</span></a></li>
+      <li><a href="articles/a2.html">물가 2.7%로 둔화인데 가공식품 3.2%…연말연초 &#x27;줄인상&#x27; 언제까지<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>K-푸드 수출</h3>
+    <ul>
+      <li><a href="articles/a15.html">송미령 장관 14일 뉴욕·리마행…K푸드 수출, 미주·중남미로 넓힌다<span class="d">12.14</span></a></li>
+      <li><a href="articles/a12.html">김·김치 국제규격 선점…정부, K푸드 &#x27;규제 장벽&#x27; 대응 전략<span class="d">12.11</span></a></li>
+      <li><a href="articles/a3.html">K-푸드+ 수출 122.9억 달러 역대 최고…라면·포도가 끌었다<span class="d">12.10</span></a></li>
+      <li><a href="articles/a10.html">쌀가공식품 수출 8.9%↑…&#x27;포스트 라면&#x27;으로 부상한 떡·면류<span class="d">12.10</span></a></li>
+      <li><a href="articles/a4.html">라면 빼면 1.8%…K-푸드 수출의 다음 주자 찾기<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>식품·표시</h3>
+    <ul>
+      <li><a href="articles/a14.html">‘무알코올’ 4개 제품서 알코올 검출…‘알코올 제로’ 광고 114건 적발<span class="d">12.13</span></a></li>
+    </ul>
+    <h3>경제·정책</h3>
+    <ul>
+      <li><a href="articles/a5.html">미 연준 0.25%p 전격 인상…한미 금리차 1%p, 환율은 1,320원대<span class="d">12.10</span></a></li>
+      <li><a href="articles/a6.html">2027년 예산 확정…수출바우처 2배, 피지컬 AI 실증 1,728억 신설<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>시사·산업</h3>
+    <ul>
+      <li><a href="articles/a7.html">&#x27;피지컬 AI&#x27;가 식품공장 문 두드린다…코리아 테크 페스티벌 개막<span class="d">12.10</span></a></li>
+      <li><a href="articles/a8.html">소매판매 4.2% 감소 &#x27;6년여 만에 최대&#x27;…물가보다 무거운 장바구니<span class="d">12.10</span></a></li>
+    </ul>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
@@ -1531,7 +1591,7 @@ function render() {
 
     leadSlot.innerHTML = `
       <div class="lead-grid">
-        <article class="lead" onclick="openArticle('${h.id}')">
+        <a class="lead" href="articles/${h.id}.html" onclick="return artClick(event,'${h.id}')">
           <figure class="lead-fig">
             <img src="${thumb(h)}" alt="${escapeHtml(h.title)}" width="800" height="450">
             <figcaption>${credit(h)}</figcaption>
@@ -1540,17 +1600,17 @@ function render() {
           <h2>${escapeHtml(h.title)}</h2>
           <p class="dek">${escapeHtml(h.summary || h.body.slice(0, 140))}</p>
           <div class="byline"><strong>${escapeHtml(h.author)}</strong> · ${escapeHtml(dstr(h.date))}</div>
-        </article>
+        </a>
         <div class="lead-side">
           ${side.map(a => `
-            <article class="side-item" onclick="openArticle('${a.id}')">
+            <a class="side-item" href="articles/${a.id}.html" onclick="return artClick(event,'${a.id}')">
               <div class="side-text">
                 <div class="side-cat">${escapeHtml(a.cat)}</div>
                 <h3>${escapeHtml(a.title)}</h3>
                 <div class="side-by">${escapeHtml(a.author)}</div>
               </div>
               <img class="side-thumb" src="${thumb(a)}" alt="" width="84" height="60" loading="lazy">
-            </article>`).join("")}
+            </a>`).join("")}
           <div class="briefs">
             <div class="briefs-head">단신</div>
             <ul id="brief-list"></ul>
@@ -1562,7 +1622,7 @@ function render() {
     if (bl) bl.innerHTML = BRIEFS.map(b => {
       const src = all.find(x => x.id === b.id);
       const by = src ? src.author : BYLINE;
-      return `<li onclick="openArticle('${b.id}')"><b>${escapeHtml(b.k)}</b> ${escapeHtml(b.t)}<span class="brief-by">${escapeHtml(by)}</span></li>`;
+      return `<li><a href="articles/${b.id}.html" onclick="return artClick(event,'${b.id}')"><b>${escapeHtml(b.k)}</b> ${escapeHtml(b.t)}<span class="brief-by">${escapeHtml(by)}</span></a></li>`;
     }).join("");
 
     if (rest.length === 0) {
@@ -1570,7 +1630,7 @@ function render() {
     } else {
       band.style.display = "block";
       listEl.innerHTML = rest.map(a => `
-        <article class="story" onclick="openArticle('${a.id}')">
+        <a class="story" href="articles/${a.id}.html" onclick="return artClick(event,'${a.id}')">
           <figure>
             <img src="${thumb(a)}" alt="${escapeHtml(a.title)}" width="400" height="225" loading="lazy">
             <figcaption>${credit(a)}</figcaption>
@@ -1579,7 +1639,7 @@ function render() {
           <h3>${escapeHtml(a.title)}</h3>
           <p>${escapeHtml(a.summary || a.body.slice(0, 100))}</p>
           <div class="byline">${escapeHtml(a.author)} · ${escapeHtml(dstr(a.date))}</div>
-        </article>`).join("");
+        </a>`).join("");
     }
   }
 
@@ -1587,10 +1647,10 @@ function render() {
     const a = all.find(x => x.id === id);
     if (!a) return "";
     return `
-      <div class="rank-item" onclick="openArticle('${a.id}')">
+      <a class="rank-item" href="articles/${a.id}.html" onclick="return artClick(event,'${a.id}')">
         <span class="rank-num">${idx + 1}</span>
         <span class="rank-title">${escapeHtml(a.title)}</span>
-      </div>`;
+      </a>`;
   }).join("");
 }
 
@@ -1603,6 +1663,13 @@ function bodyHTML(body) {
     if (i === 0) return '<p class="lead">' + escapeHtml(t) + "</p>";
     return "<p>" + escapeHtml(t) + "</p>";
   }).join("");
+}
+
+function artClick(e, id) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1) return true;
+  e.preventDefault();
+  openArticle(id);
+  return false;
 }
 
 function openArticle(id) {
