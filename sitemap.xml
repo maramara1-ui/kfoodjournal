@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a19.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a19.jpg</image:loc>
+      <image:title>미주 K푸드 2030년 40억 달러…코스트코에 두부면·채소부각 정규 매대 추진</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a18.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
