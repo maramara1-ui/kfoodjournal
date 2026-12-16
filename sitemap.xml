@@ -3,9 +3,19 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kfoodjournal.co.kr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kfoodjournal.co.kr/articles/a21.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a21.jpg</image:loc>
+      <image:title>‘작년엔 팥떡, 올해는 팥죽’…중동지 동지, 외식·편의점·간편식 3파전</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kfoodjournal.co.kr/articles/a20.html</loc>
