@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a24.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a24.jpg</image:loc>
+      <image:title>EU, 식용유 오염물질 기준 확대…라면 등 복합식품도 완제품 기준 적용</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a23.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
