@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a26.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a26.jpg</image:loc>
+      <image:title>삼양식품 4년 연속 수출탑 대상…K-푸드+ 수출 135.9억 달러</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a25.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
