@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a27.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a27.jpg</image:loc>
+      <image:title>불닭 대신 우지, 신라면은 3종…라면 3사의 엇갈린 &apos;안방&apos; 전략</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a26.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
