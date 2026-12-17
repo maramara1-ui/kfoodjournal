@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a25.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a25.jpg</image:loc>
+      <image:title>농식품 수출 100억 달러 첫 돌파했지만…라면 빼면 성장률 1.7%</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a24.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
