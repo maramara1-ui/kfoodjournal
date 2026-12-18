@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a28.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a28.jpg</image:loc>
+      <image:title>가루쌀로 쌀과자·쌀국수까지…농협식품, 쌀가공식품 12종 출시</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a27.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
