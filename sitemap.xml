@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a29.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a29.jpg</image:loc>
+      <image:title>K-상표 1호 제품 나왔다…그레인온 효소 16개국 수출, 식품사 25곳 승인</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a28.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
