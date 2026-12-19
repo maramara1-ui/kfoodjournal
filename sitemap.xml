@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a33.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a33.jpg</image:loc>
+      <image:title>수출기업 81% &quot;K-콘텐츠가 새 시장 연다&quot;…정부 연계 지원은 6%만 이용</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a32.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
