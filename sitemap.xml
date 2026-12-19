@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a31.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a31.jpg</image:loc>
+      <image:title>빼빼로 수출 962억 원…과자류 수출 7.7% 늘어난 &apos;K스낵&apos;의 현지 유통 공식</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a30.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
