@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a35.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a35.jpg</image:loc>
+      <image:title>영덕대게라면 일본 첫 수출…야마카타야 백화점 입점</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a34.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
