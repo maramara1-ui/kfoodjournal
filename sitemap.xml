@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a34.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a34.jpg</image:loc>
+      <image:title>11억 달러 K-김 시장에 오리온 출사표…수출 성장률은 0.8%로 둔화</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a33.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
