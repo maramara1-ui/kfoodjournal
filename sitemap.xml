@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a36.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a36.jpg</image:loc>
+      <image:title>K푸드 수출 1~11월 113.3억 달러…사상 첫 120억 달러 돌파 눈앞</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a35.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
