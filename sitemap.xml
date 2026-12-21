@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a37.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a37.jpg</image:loc>
+      <image:title>1997떡볶이, 3분 상온 조리로 호주 뚫었다…물류비 50% 절감</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a36.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
