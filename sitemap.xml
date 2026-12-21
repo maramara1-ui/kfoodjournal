@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a39.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a39.jpg</image:loc>
+      <image:title>치킨도 &apos;어린이 기호식품&apos;…2028년부터 영양표시·광고 규제</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a38.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
