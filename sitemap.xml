@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a38.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a38.jpg</image:loc>
+      <image:title>GMO 완전표시제 31일 시행…간장·물엿·식용유도 원료 표시</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a37.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
