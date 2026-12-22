@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a43.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a43.jpg</image:loc>
+      <image:title>장보기 횟수 2.5% 줄자 식품 구매액 -0.4%…대형마트 11.5%↓·창고형 11.4%↑</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a42.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
