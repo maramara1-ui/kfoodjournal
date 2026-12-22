@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a41.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a41.jpg</image:loc>
+      <image:title>성장 멈춘 4천억 냉동만두 시장…차별화 무기는 &apos;만두피&apos;</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a40.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
