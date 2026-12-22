@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a42.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a42.jpg</image:loc>
+      <image:title>이노비즈협회·해썹인증원, K-푸드 제조 AI 전환 지원…내년 1월 공동 사무국</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a41.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
