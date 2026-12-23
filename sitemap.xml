@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a46.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a46.jpg</image:loc>
+      <image:title>‘유과·볶음청국장·진주비빔밥·쌀엿’…대한민국식품명인 4명 새로 지정</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a45.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
