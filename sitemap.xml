@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a45.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a45.jpg</image:loc>
+      <image:title>‘불닭’ 중국서도 만든다…삼양식품 자싱공장 준공, 국내외 라면 생산능력 연 40억 개로</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a44.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
