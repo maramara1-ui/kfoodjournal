@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a44.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a44.jpg</image:loc>
+      <image:title>수입 밀빵보다 21% 비싸도 산다…국산 밀 신품종 빵 소비자 평가서 호평</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a43.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
