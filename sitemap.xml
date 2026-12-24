@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a49.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a49.jpg</image:loc>
+      <image:title>유럽도 홀린 K라면…EU 면류 수입 1위에 올라, 美선 이탈리아 맹추격</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a48.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
