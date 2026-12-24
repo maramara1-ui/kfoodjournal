@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a48.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a48.jpg</image:loc>
+      <image:title>해외 식품법령 4,000건 한 곳에…식품안전정보원, K-푸드 수출 규제 대응 지원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a47.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
