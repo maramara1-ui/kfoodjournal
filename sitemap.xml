@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a47.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a47.jpg</image:loc>
+      <image:title>전북도, ‘K-푸드 AI 제조혁신’ 속도…대체식품·스마트 공유공장·피지컬 AI 국비 확보</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a46.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
