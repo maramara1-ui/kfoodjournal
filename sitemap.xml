@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a50.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a50.jpg</image:loc>
+      <image:title>한인마트 넘어 현지 식탁으로…aT, 2027 H-E-B 입점 지원·콜드풀링 추진</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a49.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
