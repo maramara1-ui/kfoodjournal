@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a51.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a51.jpg</image:loc>
+      <image:title>비살균 액란은 가열살균 필수…식약처, 식품기준고시 개정</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a50.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
