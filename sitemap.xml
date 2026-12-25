@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a52.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a52.jpg</image:loc>
+      <image:title>노로바이러스 7주 연속 증가…51주차 289명, 7주 만에 3.5배</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a51.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
