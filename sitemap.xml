@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a53.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a53.jpg</image:loc>
+      <image:title>내년은 &apos;K-TEA&apos; 원년…말차 열풍에 보성 차 산업 날개</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a52.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
