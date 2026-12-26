@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a55.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a55.jpg</image:loc>
+      <image:title>밥은 110g, 고기는 120g…한 끼만큼 줄이는 식품업계</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a54.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
