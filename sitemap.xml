@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a54.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a54.jpg</image:loc>
+      <image:title>두쫀쿠→버터떡→피자설기→머랭롤…올해 편의점·카페 달군 SNS 디저트</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a53.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
