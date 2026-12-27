@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a56.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a56.jpg</image:loc>
+      <image:title>美, 중국·일본 제치고 K-푸드 최대 수출 시장…정부 &apos;수출 2.0&apos; 가동</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a55.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
