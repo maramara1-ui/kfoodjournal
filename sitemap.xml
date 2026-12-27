@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a58.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a58.jpg</image:loc>
+      <image:title>K푸드가 키운 시장 경쟁사도 웃었다…저가 유사품 확산에 프리미엄 전략 흔들</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a57.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
