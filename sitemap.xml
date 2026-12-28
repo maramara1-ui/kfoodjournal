@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a59.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a59.jpg</image:loc>
+      <image:title>24시간 저온저장고가 &apos;전기 먹는 하마&apos;…칠갑농산, 인버터 냉동기로 92만kWh 절감 기대</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a58.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
