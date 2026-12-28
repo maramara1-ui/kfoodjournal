@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a62.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a62.jpg</image:loc>
+      <image:title>배추김치 넘어 실비김치·나소야까지…대상·풀무원, 美 김치 시장 공략 가속</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a61.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
