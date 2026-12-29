@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a64.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a64.jpg</image:loc>
+      <image:title>빙그레 &apos;투게더&apos; 1만원 시대…새해부터 편의점 먹거리 줄인상</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a63.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
