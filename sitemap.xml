@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a65.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a65.jpg</image:loc>
+      <image:title>이마트·롯데마트, 31일부터 신년 할인전…떡국떡 2,990원·한우 반값</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a64.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
