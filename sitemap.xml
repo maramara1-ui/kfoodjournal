@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a67.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a67.jpg</image:loc>
+      <image:title>콜센터 위탁사 한 곳 뚫리자 식품 5개사 고객정보 유출…외주 보안 도마 위</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a66.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
