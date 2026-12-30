@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a68.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a68.jpg</image:loc>
+      <image:title>설탕 줄이고 세계로…K푸드 &apos;저당&apos; 승부수, 저당 초코파이 5,600만개</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a67.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
