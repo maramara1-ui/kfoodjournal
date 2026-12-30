@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a66.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a66.jpg</image:loc>
+      <image:title>밀봉 축산물 살균·급속냉동, 일반 식품업체에 맡긴다…&apos;축산물 위생관리법&apos; 31일 시행</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a65.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
