@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a70.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a70.jpg</image:loc>
+      <image:title>한복 입은 &apos;복떡이 케이크&apos;·1인용 떡만둣국…식품업계, 붉은 양의 해 신년 마케팅 봇물</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a69.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
