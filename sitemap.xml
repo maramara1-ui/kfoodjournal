@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a72.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a72.jpg</image:loc>
+      <image:title>K푸드 수출 132.3억 달러 역대 최대…11년 연속 플러스, 5대 소비재 첫 500억 돌파</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a71.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
