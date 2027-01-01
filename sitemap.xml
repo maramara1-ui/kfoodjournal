@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a74.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a74.jpg</image:loc>
+      <image:title>오리온 베트남 2,860억·BBQ 아프리카 첫발…양띠 CEO들 &apos;해외 공장&apos; 승부</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a73.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
