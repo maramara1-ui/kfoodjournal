@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a76.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a76.jpg</image:loc>
+      <image:title>美 FDA·USDA, 신규 식품·육류 라벨 규정 &apos;통일 준수일 2030년 1월 1일&apos;</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a75.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
