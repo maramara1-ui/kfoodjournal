@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kfoodjournal.co.kr/articles/a75.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kfoodjournal.co.kr/images/a75.jpg</image:loc>
+      <image:title>겨울방학 앞둔 어린이 음료…곰보배추·유산균·&apos;아기상어&apos;로 차별화</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://kfoodjournal.co.kr/articles/a74.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
